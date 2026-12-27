@@ -1,0 +1,4 @@
+Risk Name,Likelihood,Impact,Risk Score,Risk Level,Recommendation
+phishing attack,4,5,20,CRITICAL,Immediate action required
+Wea passwrd,4,5,20,CRITICAL,Immediate action required
+3,4,3,12,MEDIUM,Monitor and reduce the risk
